@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Login | Note App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* main card */
+        .login-card {
+            background: rgba(255, 255, 255, 0.96);
+            border-radius: 32px;
+            box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.35), 0 2px 8px rgba(0, 0, 0, 0.08);
+            padding: 32px 28px 38px 28px;
+            width: 100%;
+            max-width: 440px;
+            transition: all 0.2s ease;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        h2 {
+            margin: 0 0 12px 0;
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            background: linear-gradient(120deg, #1e293b, #2d3a4f);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            text-align: center;
+        }
+
+        .title-underline {
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            margin: 0 auto 28px auto;
+            border-radius: 4px;
+        }
+
+        .input-row {
+            margin-bottom: 22px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .input-row label {
+            font-weight: 600;
+            color: #1e293b;
+            width: 85px;
+            font-size: 15px;
+            letter-spacing: 0.3px;
+        }
+
+        .input-row input {
+            flex: 1;
+            padding: 12px 14px;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 20px;
+            font-size: 15px;
+            background-color: #ffffff;
+            transition: all 0.2s;
+            outline: none;
+            font-family: inherit;
+            color: #0f172a;
+            font-weight: 500;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+        }
+
+        .input-row input:focus {
+            border-color: #8b5cf6;
+            box-shadow: 0 0 0 3px rgba(139,92,246,0.1);
+        }
+
+        .btn-login {
+            background: linear-gradient(105deg, #3b82f6 0%, #8b5cf6 100%);
+            border: none;
+            color: white;
+            font-size: 17px;
+            font-weight: 600;
+            padding: 14px 18px;
+            border-radius: 44px;
+            width: 100%;
+            cursor: pointer;
+            transition: transform 0.15s, box-shadow 0.2s, opacity 0.2s;
+            box-shadow: 0 8px 18px rgba(59,130,246,0.25);
+            font-family: inherit;
+            letter-spacing: 0.3px;
+        }
+
+        .btn-login:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 10px 22px rgba(59,130,246,0.35);
+        }
+
+        .btn-login:active {
+            transform: translateY(1px);
+        }
+
+        .register-link {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: #a5b4fc;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .register-link:hover {
+            color: #c7d2fe;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-card">
+        <h2>Login</h2>
+        <div class="title-underline"></div>
+        
+        <div class="input-row">
+            <label>username</label>
+            <input type="text" placeholder="Enter username" id="username">
+        </div>
+        
+        <div class="input-row">
+            <label>password</label>
+            <input type="password" placeholder="••••••••" id="password">
+        </div>
+        
+        <button class="btn-login" onclick="login()">LogIn</button>
+    </div>
+    <a href="./registor.html" class="register-link">register here</a>
+    <script src="./script.js"></script>
+</body>
+</html>
